@@ -93,7 +93,7 @@ HERO_TEMPLATE = Template("""<svg xmlns="http://www.w3.org/2000/svg" width="1200"
   <text class="mono ink" x="48" y="56" font-size="11" letter-spacing="3" text-transform="uppercase">$dateline</text>
   <circle class="dot" cx="840" cy="51.5" r="3.5"/>
   <text class="mono ink" x="852" y="56" font-size="11" letter-spacing="3">SHIPPING DAILY</text>
-  <text class="mono ink" x="1152" y="56" font-size="11" letter-spacing="3" text-anchor="end">SEOUL</text>
+  <text class="mono ink" x="1152" y="56" font-size="11" letter-spacing="3" text-anchor="end">DALLAS &amp; SEOUL</text>
   <line class="rule" x1="48" y1="70" x2="1152" y2="70"/>
 
   <!-- Left column: byline, name, abstract -->
